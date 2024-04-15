@@ -53,10 +53,12 @@
 
   &nbsp;　**5. 반환된 과정명이 데이터베이스에 존재하는지 확인 후 존재 여부를 반환한다.**
 
-<p>&nbsp;　　<img src="https://github.com/beyond-sw-camp/be02-3rd-developer_passion-fashion/assets/148875644/9825eac8-60cc-425c-a623-7863709afbf1" width=70%" height="50%"></p>
+<p>&nbsp;　　<img src="https://github.com/beyond-sw-camp/be02-3rd-developer_passion-fashion/assets/148875644/9825eac8-60cc-425c-a623-7863709afbf1" width=50%" height="30%"></p>
+
+<br>
 
   &nbsp;　**6. 반환된 결과를 바탕으로 클라이언트에게 응답해준다.**
 
-<p>&nbsp;　　<img src="https://github.com/beyond-sw-camp/be02-3rd-developer_passion-fashion/assets/148875644/e49f9397-aadc-4086-b7ea-8300c0fa6726" width=70%" height="50%"></p>
+<p>&nbsp;　　<img src="https://github.com/beyond-sw-camp/be02-3rd-developer_passion-fashion/assets/148875644/e49f9397-aadc-4086-b7ea-8300c0fa6726" width=50%" height="30%"></p>
 
 <br>
